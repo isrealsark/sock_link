@@ -16,3 +16,4 @@ The generated `lib/core/database/app_database.g.dart` is required and must not b
 For Android, launch an emulator and use `flutter devices`, then `flutter run -d <android-device-id>`.
 
 To reset all local data while testing, uninstall the app from the emulator/device and reinstall it.
+"# sock_link" 
